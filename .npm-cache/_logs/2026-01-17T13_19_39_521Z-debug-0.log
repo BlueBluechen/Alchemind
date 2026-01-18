@@ -1,0 +1,499 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.6.2
+2 info using node@v24.13.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/carachen/Documents/cyber ldl/.npmrc
+5 silly config load:file:/Users/carachen/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "--loglevel" "info" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:/Users/carachen/Documents/cyber ldl/.npm-cache/_logs/2026-01-17T13_19_39_521Z-
+10 verbose logfile /Users/carachen/Documents/cyber ldl/.npm-cache/_logs/2026-01-17T13_19_39_521Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest @emotion/react@11.14.0
+15 silly packumentCache full:https://registry.npmjs.org/@emotion%2freact cache-miss
+16 http cache https://registry.npmjs.org/@emotion%2freact 4ms (cache hit)
+17 silly packumentCache full:https://registry.npmjs.org/@emotion%2freact set size:196548 disposed:false
+18 silly fetch manifest react@18.3.1
+19 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+20 http cache https://registry.npmjs.org/react 5ms (cache hit)
+21 silly packumentCache full:https://registry.npmjs.org/react set size:6390293 disposed:false
+22 silly fetch manifest @emotion/styled@11.14.1
+23 silly packumentCache full:https://registry.npmjs.org/@emotion%2fstyled cache-miss
+24 http cache https://registry.npmjs.org/@emotion%2fstyled 1ms (cache hit)
+25 silly packumentCache full:https://registry.npmjs.org/@emotion%2fstyled set size:286397 disposed:false
+26 silly fetch manifest @mui/icons-material@7.3.5
+27 silly packumentCache full:https://registry.npmjs.org/@mui%2ficons-material cache-miss
+28 http cache https://registry.npmjs.org/@mui%2ficons-material 1ms (cache hit)
+29 silly packumentCache full:https://registry.npmjs.org/@mui%2ficons-material set size:499663 disposed:false
+30 silly fetch manifest @mui/material@7.3.5
+31 silly packumentCache full:https://registry.npmjs.org/@mui%2fmaterial cache-miss
+32 http cache https://registry.npmjs.org/@mui%2fmaterial 2ms (cache hit)
+33 silly packumentCache full:https://registry.npmjs.org/@mui%2fmaterial set size:824143 disposed:false
+34 silly fetch manifest @mui/material-pigment-css@^7.3.5
+35 silly packumentCache full:https://registry.npmjs.org/@mui%2fmaterial-pigment-css cache-miss
+36 http cache https://registry.npmjs.org/@mui%2fmaterial-pigment-css 1ms (cache hit)
+37 silly packumentCache full:https://registry.npmjs.org/@mui%2fmaterial-pigment-css set size:211228 disposed:false
+38 silly fetch manifest @pigment-css/react@^0.0.30
+39 silly packumentCache full:https://registry.npmjs.org/@pigment-css%2freact cache-miss
+40 http cache https://registry.npmjs.org/@pigment-css%2freact 1ms (cache hit)
+41 silly packumentCache full:https://registry.npmjs.org/@pigment-css%2freact set size:174507 disposed:false
+42 silly fetch manifest @types/react@^17.0.0 || ^18.0.0 || ^19.0.0
+43 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+44 http cache https://registry.npmjs.org/@types%2freact 2ms (cache hit)
+45 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:2546526 disposed:false
+46 silly fetch manifest react-dom@18.3.1
+47 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+48 http cache https://registry.npmjs.org/react-dom 6ms (cache hit)
+49 silly packumentCache full:https://registry.npmjs.org/react-dom set size:8422649 disposed:false
+50 silly fetch manifest @popperjs/core@2.11.8
+51 silly packumentCache full:https://registry.npmjs.org/@popperjs%2fcore cache-miss
+52 http cache https://registry.npmjs.org/@popperjs%2fcore 3ms (cache hit)
+53 silly packumentCache full:https://registry.npmjs.org/@popperjs%2fcore set size:579534 disposed:false
+54 silly fetch manifest @radix-ui/react-accordion@1.2.3
+55 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-accordion cache-miss
+56 http cache https://registry.npmjs.org/@radix-ui%2freact-accordion 3ms (cache hit)
+57 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-accordion set size:830703 disposed:false
+58 silly fetch manifest @types/react@*
+59 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+60 http cache https://registry.npmjs.org/@types%2freact 3ms (cache hit)
+61 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:2546526 disposed:false
+62 silly fetch manifest @types/react-dom@*
+63 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom cache-miss
+64 http cache https://registry.npmjs.org/@types%2freact-dom 1ms (cache hit)
+65 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom set size:429026 disposed:false
+66 silly fetch manifest @radix-ui/react-alert-dialog@1.1.6
+67 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-alert-dialog cache-miss
+68 http cache https://registry.npmjs.org/@radix-ui%2freact-alert-dialog 2ms (cache hit)
+69 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-alert-dialog set size:945599 disposed:false
+70 silly fetch manifest @radix-ui/react-aspect-ratio@1.1.2
+71 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-aspect-ratio cache-miss
+72 http cache https://registry.npmjs.org/@radix-ui%2freact-aspect-ratio 1ms (cache hit)
+73 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-aspect-ratio set size:590666 disposed:false
+74 silly fetch manifest @radix-ui/react-avatar@1.1.3
+75 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-avatar cache-miss
+76 http cache https://registry.npmjs.org/@radix-ui%2freact-avatar 1ms (cache hit)
+77 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-avatar set size:681949 disposed:false
+78 silly fetch manifest @radix-ui/react-checkbox@1.1.4
+79 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-checkbox cache-miss
+80 http cache https://registry.npmjs.org/@radix-ui%2freact-checkbox 1ms (cache hit)
+81 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-checkbox set size:851310 disposed:false
+82 silly fetch manifest @radix-ui/react-collapsible@1.1.3
+83 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-collapsible cache-miss
+84 http cache https://registry.npmjs.org/@radix-ui%2freact-collapsible 1ms (cache hit)
+85 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-collapsible set size:801871 disposed:false
+86 silly fetch manifest @radix-ui/react-context-menu@2.2.6
+87 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-context-menu cache-miss
+88 http cache https://registry.npmjs.org/@radix-ui%2freact-context-menu 2ms (cache hit)
+89 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-context-menu set size:1044411 disposed:false
+90 silly fetch manifest @radix-ui/react-dialog@1.1.6
+91 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-dialog cache-miss
+92 http cache https://registry.npmjs.org/@radix-ui%2freact-dialog 1ms (cache hit)
+93 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-dialog set size:1036325 disposed:false
+94 silly fetch manifest @radix-ui/react-dropdown-menu@2.1.6
+95 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-dropdown-menu cache-miss
+96 http cache https://registry.npmjs.org/@radix-ui%2freact-dropdown-menu 1ms (cache hit)
+97 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-dropdown-menu set size:1049847 disposed:false
+98 silly fetch manifest @radix-ui/react-hover-card@1.1.6
+99 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-hover-card cache-miss
+100 http cache https://registry.npmjs.org/@radix-ui%2freact-hover-card 4ms (cache hit)
+101 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-hover-card set size:971323 disposed:false
+102 silly fetch manifest @radix-ui/react-label@2.1.2
+103 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-label cache-miss
+104 http cache https://registry.npmjs.org/@radix-ui%2freact-label 2ms (cache hit)
+105 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-label set size:622756 disposed:false
+106 silly fetch manifest @radix-ui/react-menubar@1.1.6
+107 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-menubar cache-miss
+108 http cache https://registry.npmjs.org/@radix-ui%2freact-menubar 1ms (cache hit)
+109 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-menubar set size:549851 disposed:false
+110 silly fetch manifest @radix-ui/react-navigation-menu@1.2.5
+111 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-navigation-menu cache-miss
+112 http cache https://registry.npmjs.org/@radix-ui%2freact-navigation-menu 1ms (cache hit)
+113 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-navigation-menu set size:795749 disposed:false
+114 silly fetch manifest @radix-ui/react-popover@1.1.6
+115 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-popover cache-miss
+116 http cache https://registry.npmjs.org/@radix-ui%2freact-popover 2ms (cache hit)
+117 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-popover set size:1089273 disposed:false
+118 silly fetch manifest @radix-ui/react-progress@1.1.2
+119 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-progress cache-miss
+120 http cache https://registry.npmjs.org/@radix-ui%2freact-progress 1ms (cache hit)
+121 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-progress set size:596750 disposed:false
+122 silly fetch manifest @radix-ui/react-radio-group@1.2.3
+123 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-radio-group cache-miss
+124 http cache https://registry.npmjs.org/@radix-ui%2freact-radio-group 1ms (cache hit)
+125 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-radio-group set size:908487 disposed:false
+126 silly fetch manifest @radix-ui/react-scroll-area@1.2.3
+127 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-scroll-area cache-miss
+128 http cache https://registry.npmjs.org/@radix-ui%2freact-scroll-area 1ms (cache hit)
+129 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-scroll-area set size:867381 disposed:false
+130 silly fetch manifest @radix-ui/react-select@2.1.6
+131 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-select cache-miss
+132 http cache https://registry.npmjs.org/@radix-ui%2freact-select 2ms (cache hit)
+133 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-select set size:940573 disposed:false
+134 silly fetch manifest @radix-ui/react-separator@1.1.2
+135 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-separator cache-miss
+136 http cache https://registry.npmjs.org/@radix-ui%2freact-separator 0ms (cache hit)
+137 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-separator set size:589871 disposed:false
+138 silly fetch manifest @radix-ui/react-slider@1.2.3
+139 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-slider cache-miss
+140 http cache https://registry.npmjs.org/@radix-ui%2freact-slider 1ms (cache hit)
+141 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-slider set size:816874 disposed:false
+142 silly fetch manifest @radix-ui/react-slot@1.1.2
+143 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-slot cache-miss
+144 http cache https://registry.npmjs.org/@radix-ui%2freact-slot 0ms (cache hit)
+145 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-slot set size:387271 disposed:false
+146 silly fetch manifest @radix-ui/react-switch@1.1.3
+147 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-switch cache-miss
+148 http cache https://registry.npmjs.org/@radix-ui%2freact-switch 1ms (cache hit)
+149 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-switch set size:723564 disposed:false
+150 silly fetch manifest @radix-ui/react-tabs@1.1.3
+151 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-tabs cache-miss
+152 http cache https://registry.npmjs.org/@radix-ui%2freact-tabs 1ms (cache hit)
+153 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-tabs set size:855865 disposed:false
+154 silly fetch manifest @radix-ui/react-toggle-group@1.1.2
+155 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-toggle-group cache-miss
+156 http cache https://registry.npmjs.org/@radix-ui%2freact-toggle-group 1ms (cache hit)
+157 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-toggle-group set size:799697 disposed:false
+158 silly fetch manifest @radix-ui/react-toggle@1.1.2
+159 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-toggle cache-miss
+160 http cache https://registry.npmjs.org/@radix-ui%2freact-toggle 1ms (cache hit)
+161 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-toggle set size:655369 disposed:false
+162 silly fetch manifest @radix-ui/react-tooltip@1.1.8
+163 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-tooltip cache-miss
+164 http cache https://registry.npmjs.org/@radix-ui%2freact-tooltip 4ms (cache hit)
+165 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-tooltip set size:1098971 disposed:false
+166 silly fetch manifest class-variance-authority@0.7.1
+167 silly packumentCache full:https://registry.npmjs.org/class-variance-authority cache-miss
+168 http cache https://registry.npmjs.org/class-variance-authority 1ms (cache hit)
+169 silly packumentCache full:https://registry.npmjs.org/class-variance-authority set size:96388 disposed:false
+170 silly fetch manifest clsx@2.1.1
+171 silly packumentCache full:https://registry.npmjs.org/clsx cache-miss
+172 http cache https://registry.npmjs.org/clsx 1ms (cache hit)
+173 silly packumentCache full:https://registry.npmjs.org/clsx set size:42506 disposed:false
+174 silly fetch manifest cmdk@1.1.1
+175 silly packumentCache full:https://registry.npmjs.org/cmdk cache-miss
+176 http cache https://registry.npmjs.org/cmdk 1ms (cache hit)
+177 silly packumentCache full:https://registry.npmjs.org/cmdk set size:102891 disposed:false
+178 silly fetch manifest date-fns@3.6.0
+179 silly packumentCache full:https://registry.npmjs.org/date-fns cache-miss
+180 http cache https://registry.npmjs.org/date-fns 3ms (cache hit)
+181 silly packumentCache full:https://registry.npmjs.org/date-fns set size:3443779 disposed:false
+182 silly fetch manifest embla-carousel-react@8.6.0
+183 silly packumentCache full:https://registry.npmjs.org/embla-carousel-react cache-miss
+184 http cache https://registry.npmjs.org/embla-carousel-react 1ms (cache hit)
+185 silly packumentCache full:https://registry.npmjs.org/embla-carousel-react set size:393785 disposed:false
+186 silly fetch manifest input-otp@1.4.2
+187 silly packumentCache full:https://registry.npmjs.org/input-otp cache-miss
+188 http cache https://registry.npmjs.org/input-otp 4ms (cache hit)
+189 silly packumentCache full:https://registry.npmjs.org/input-otp set size:85904 disposed:false
+190 silly fetch manifest lucide-react@0.487.0
+191 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+192 http cache https://registry.npmjs.org/lucide-react 5ms (cache hit)
+193 silly packumentCache full:https://registry.npmjs.org/lucide-react set size:2147355 disposed:false
+194 silly fetch manifest motion@12.23.24
+195 silly packumentCache full:https://registry.npmjs.org/motion cache-miss
+196 http cache https://registry.npmjs.org/motion 2ms (cache hit)
+197 silly packumentCache full:https://registry.npmjs.org/motion set size:1249195 disposed:false
+198 silly fetch manifest @emotion/is-prop-valid@*
+199 silly packumentCache full:https://registry.npmjs.org/@emotion%2fis-prop-valid cache-miss
+200 http cache https://registry.npmjs.org/@emotion%2fis-prop-valid 0ms (cache hit)
+201 silly packumentCache full:https://registry.npmjs.org/@emotion%2fis-prop-valid set size:96664 disposed:false
+202 silly fetch manifest next-themes@0.4.6
+203 silly packumentCache full:https://registry.npmjs.org/next-themes cache-miss
+204 http cache https://registry.npmjs.org/next-themes 1ms (cache hit)
+205 silly packumentCache full:https://registry.npmjs.org/next-themes set size:162039 disposed:false
+206 silly fetch manifest react-day-picker@8.10.1
+207 silly packumentCache full:https://registry.npmjs.org/react-day-picker cache-miss
+208 http cache https://registry.npmjs.org/react-day-picker 1ms (cache hit)
+209 silly packumentCache full:https://registry.npmjs.org/react-day-picker set size:1099968 disposed:false
+210 silly fetch manifest react-dnd@16.0.1
+211 silly packumentCache full:https://registry.npmjs.org/react-dnd cache-miss
+212 http cache https://registry.npmjs.org/react-dnd 1ms (cache hit)
+213 silly packumentCache full:https://registry.npmjs.org/react-dnd set size:369630 disposed:false
+214 silly fetch manifest @types/hoist-non-react-statics@>= 3.3.1
+215 silly packumentCache full:https://registry.npmjs.org/@types%2fhoist-non-react-statics cache-miss
+216 http cache https://registry.npmjs.org/@types%2fhoist-non-react-statics 1ms (cache hit)
+217 silly packumentCache full:https://registry.npmjs.org/@types%2fhoist-non-react-statics set size:21346 disposed:false
+218 silly fetch manifest @types/node@>= 12
+219 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+220 http cache https://registry.npmjs.org/@types%2fnode 7ms (cache hit)
+221 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:10797446 disposed:false
+222 silly fetch manifest react-dnd-html5-backend@16.0.1
+223 silly packumentCache full:https://registry.npmjs.org/react-dnd-html5-backend cache-miss
+224 http cache https://registry.npmjs.org/react-dnd-html5-backend 1ms (cache hit)
+225 silly packumentCache full:https://registry.npmjs.org/react-dnd-html5-backend set size:223941 disposed:false
+226 silly fetch manifest react-hook-form@7.55.0
+227 silly packumentCache full:https://registry.npmjs.org/react-hook-form cache-miss
+228 http cache https://registry.npmjs.org/react-hook-form 3ms (cache hit)
+229 silly packumentCache full:https://registry.npmjs.org/react-hook-form set size:5107112 disposed:false
+230 silly fetch manifest react-popper@2.3.0
+231 silly packumentCache full:https://registry.npmjs.org/react-popper cache-miss
+232 http cache https://registry.npmjs.org/react-popper 1ms (cache hit)
+233 silly packumentCache full:https://registry.npmjs.org/react-popper set size:414555 disposed:false
+234 silly fetch manifest react-resizable-panels@2.1.7
+235 silly packumentCache full:https://registry.npmjs.org/react-resizable-panels cache-miss
+236 http cache https://registry.npmjs.org/react-resizable-panels 1ms (cache hit)
+237 silly packumentCache full:https://registry.npmjs.org/react-resizable-panels set size:620765 disposed:false
+238 silly fetch manifest react-responsive-masonry@2.7.1
+239 silly packumentCache full:https://registry.npmjs.org/react-responsive-masonry cache-miss
+240 http cache https://registry.npmjs.org/react-responsive-masonry 1ms (cache hit)
+241 silly packumentCache full:https://registry.npmjs.org/react-responsive-masonry set size:85381 disposed:false
+242 silly fetch manifest react-slick@0.31.0
+243 silly packumentCache full:https://registry.npmjs.org/react-slick cache-miss
+244 http cache https://registry.npmjs.org/react-slick 0ms (cache hit)
+245 silly packumentCache full:https://registry.npmjs.org/react-slick set size:382220 disposed:false
+246 silly fetch manifest recharts@2.15.2
+247 silly packumentCache full:https://registry.npmjs.org/recharts cache-miss
+248 http cache https://registry.npmjs.org/recharts 2ms (cache hit)
+249 silly packumentCache full:https://registry.npmjs.org/recharts set size:1321618 disposed:false
+250 silly fetch manifest sonner@2.0.3
+251 silly packumentCache full:https://registry.npmjs.org/sonner cache-miss
+252 http cache https://registry.npmjs.org/sonner 1ms (cache hit)
+253 silly packumentCache full:https://registry.npmjs.org/sonner set size:143249 disposed:false
+254 silly fetch manifest tailwind-merge@3.2.0
+255 silly packumentCache full:https://registry.npmjs.org/tailwind-merge cache-miss
+256 http cache https://registry.npmjs.org/tailwind-merge 1ms (cache hit)
+257 silly packumentCache full:https://registry.npmjs.org/tailwind-merge set size:1411343 disposed:false
+258 silly fetch manifest tw-animate-css@1.3.8
+259 silly packumentCache full:https://registry.npmjs.org/tw-animate-css cache-miss
+260 http cache https://registry.npmjs.org/tw-animate-css 0ms (cache hit)
+261 silly packumentCache full:https://registry.npmjs.org/tw-animate-css set size:166212 disposed:false
+262 silly fetch manifest vaul@1.1.2
+263 silly packumentCache full:https://registry.npmjs.org/vaul cache-miss
+264 http cache https://registry.npmjs.org/vaul 1ms (cache hit)
+265 silly packumentCache full:https://registry.npmjs.org/vaul set size:132229 disposed:false
+266 silly fetch manifest @tailwindcss/vite@4.1.12
+267 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2fvite cache-miss
+268 http cache https://registry.npmjs.org/@tailwindcss%2fvite 2ms (cache hit)
+269 silly packumentCache full:https://registry.npmjs.org/@tailwindcss%2fvite set size:1783188 disposed:false
+270 silly fetch manifest vite@6.3.5
+271 silly packumentCache full:https://registry.npmjs.org/vite cache-miss
+272 http cache https://registry.npmjs.org/vite 27ms (cache hit)
+273 silly packumentCache full:https://registry.npmjs.org/vite set size:38689949 disposed:false
+274 silly fetch manifest @types/node@^18.0.0 || ^20.0.0 || >=22.0.0
+275 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+276 http cache https://registry.npmjs.org/@types%2fnode 8ms (cache hit)
+277 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:10797446 disposed:false
+278 silly fetch manifest jiti@>=1.21.0
+279 silly packumentCache full:https://registry.npmjs.org/jiti cache-miss
+280 http cache https://registry.npmjs.org/jiti 3ms (cache hit)
+281 silly packumentCache full:https://registry.npmjs.org/jiti set size:382310 disposed:false
+282 silly fetch manifest less@*
+283 silly packumentCache full:https://registry.npmjs.org/less cache-miss
+284 http cache https://registry.npmjs.org/less 3ms (cache hit)
+285 silly packumentCache full:https://registry.npmjs.org/less set size:430648 disposed:false
+286 silly fetch manifest lightningcss@^1.21.0
+287 silly packumentCache full:https://registry.npmjs.org/lightningcss cache-miss
+288 http cache https://registry.npmjs.org/lightningcss 1ms (cache hit)
+289 silly packumentCache full:https://registry.npmjs.org/lightningcss set size:173815 disposed:false
+290 silly fetch manifest sass@*
+291 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+292 http cache https://registry.npmjs.org/sass 2ms (cache hit)
+293 silly packumentCache full:https://registry.npmjs.org/sass set size:719969 disposed:false
+294 silly fetch manifest sass-embedded@*
+295 silly packumentCache full:https://registry.npmjs.org/sass-embedded cache-miss
+296 http cache https://registry.npmjs.org/sass-embedded 16ms (cache hit)
+297 silly packumentCache full:https://registry.npmjs.org/sass-embedded set size:403302 disposed:false
+298 silly fetch manifest stylus@*
+299 silly packumentCache full:https://registry.npmjs.org/stylus cache-miss
+300 http cache https://registry.npmjs.org/stylus 1ms (cache hit)
+301 silly packumentCache full:https://registry.npmjs.org/stylus set size:286766 disposed:false
+302 silly fetch manifest sugarss@*
+303 silly packumentCache full:https://registry.npmjs.org/sugarss cache-miss
+304 http cache https://registry.npmjs.org/sugarss 0ms (cache hit)
+305 silly packumentCache full:https://registry.npmjs.org/sugarss set size:44975 disposed:false
+306 silly fetch manifest postcss@^8.3.3
+307 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+308 http cache https://registry.npmjs.org/postcss 1ms (cache hit)
+309 silly packumentCache full:https://registry.npmjs.org/postcss set size:696248 disposed:false
+310 silly fetch manifest terser@^5.16.0
+311 silly packumentCache full:https://registry.npmjs.org/terser cache-miss
+312 http cache https://registry.npmjs.org/terser 1ms (cache hit)
+313 silly packumentCache full:https://registry.npmjs.org/terser set size:786629 disposed:false
+314 silly fetch manifest tsx@^4.8.1
+315 silly packumentCache full:https://registry.npmjs.org/tsx cache-miss
+316 http cache https://registry.npmjs.org/tsx 0ms (cache hit)
+317 silly packumentCache full:https://registry.npmjs.org/tsx set size:289592 disposed:false
+318 silly fetch manifest yaml@^2.4.2
+319 silly packumentCache full:https://registry.npmjs.org/yaml cache-miss
+320 http cache https://registry.npmjs.org/yaml 1ms (cache hit)
+321 silly packumentCache full:https://registry.npmjs.org/yaml set size:364997 disposed:false
+322 silly fetch manifest @vitejs/plugin-react@4.7.0
+323 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fplugin-react cache-miss
+324 http cache https://registry.npmjs.org/@vitejs%2fplugin-react 1ms (cache hit)
+325 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fplugin-react set size:244931 disposed:false
+326 silly fetch manifest tailwindcss@4.1.12
+327 silly packumentCache full:https://registry.npmjs.org/tailwindcss cache-miss
+328 http cache https://registry.npmjs.org/tailwindcss 7ms (cache hit)
+329 silly packumentCache full:https://registry.npmjs.org/tailwindcss set size:10106959 disposed:false
+330 silly placeDep ROOT @emotion/react@11.14.0 OK for: @figma/my-make-file@0.0.1 want: 11.14.0
+331 silly placeDep ROOT react@18.3.1 OK for: @emotion/react@11.14.0 want: >=16.8.0
+332 silly placeDep ROOT @emotion/styled@11.14.1 OK for: @figma/my-make-file@0.0.1 want: 11.14.1
+333 silly placeDep ROOT @mui/icons-material@7.3.5 OK for: @figma/my-make-file@0.0.1 want: 7.3.5
+334 silly placeDep ROOT @mui/material@7.3.5 OK for: @mui/icons-material@7.3.5 want: ^7.3.5
+335 silly placeDep ROOT react-dom@18.3.1 OK for: @mui/material@7.3.5 want: ^17.0.0 || ^18.0.0 || ^19.0.0
+336 silly placeDep ROOT @popperjs/core@2.11.8 OK for: @figma/my-make-file@0.0.1 want: 2.11.8
+337 silly placeDep ROOT @radix-ui/react-accordion@1.2.3 OK for: @figma/my-make-file@0.0.1 want: 1.2.3
+338 silly placeDep ROOT @radix-ui/react-alert-dialog@1.1.6 OK for: @figma/my-make-file@0.0.1 want: 1.1.6
+339 silly placeDep ROOT @radix-ui/react-aspect-ratio@1.1.2 OK for: @figma/my-make-file@0.0.1 want: 1.1.2
+340 silly placeDep ROOT @radix-ui/react-avatar@1.1.3 OK for: @figma/my-make-file@0.0.1 want: 1.1.3
+341 silly placeDep ROOT @radix-ui/react-checkbox@1.1.4 OK for: @figma/my-make-file@0.0.1 want: 1.1.4
+342 silly placeDep ROOT @radix-ui/react-collapsible@1.1.3 OK for: @figma/my-make-file@0.0.1 want: 1.1.3
+343 silly placeDep ROOT @radix-ui/react-context-menu@2.2.6 OK for: @figma/my-make-file@0.0.1 want: 2.2.6
+344 silly placeDep ROOT @radix-ui/react-dialog@1.1.6 OK for: @figma/my-make-file@0.0.1 want: 1.1.6
+345 silly placeDep ROOT @radix-ui/react-dropdown-menu@2.1.6 OK for: @figma/my-make-file@0.0.1 want: 2.1.6
+346 silly placeDep ROOT @radix-ui/react-hover-card@1.1.6 OK for: @figma/my-make-file@0.0.1 want: 1.1.6
+347 silly placeDep ROOT @radix-ui/react-label@2.1.2 OK for: @figma/my-make-file@0.0.1 want: 2.1.2
+348 silly placeDep ROOT @radix-ui/react-menubar@1.1.6 OK for: @figma/my-make-file@0.0.1 want: 1.1.6
+349 silly placeDep ROOT @radix-ui/react-navigation-menu@1.2.5 OK for: @figma/my-make-file@0.0.1 want: 1.2.5
+350 silly placeDep ROOT @radix-ui/react-popover@1.1.6 OK for: @figma/my-make-file@0.0.1 want: 1.1.6
+351 silly placeDep ROOT @radix-ui/react-progress@1.1.2 OK for: @figma/my-make-file@0.0.1 want: 1.1.2
+352 silly placeDep ROOT @radix-ui/react-radio-group@1.2.3 OK for: @figma/my-make-file@0.0.1 want: 1.2.3
+353 silly placeDep ROOT @radix-ui/react-scroll-area@1.2.3 OK for: @figma/my-make-file@0.0.1 want: 1.2.3
+354 silly placeDep ROOT @radix-ui/react-select@2.1.6 OK for: @figma/my-make-file@0.0.1 want: 2.1.6
+355 silly placeDep ROOT @radix-ui/react-separator@1.1.2 OK for: @figma/my-make-file@0.0.1 want: 1.1.2
+356 silly placeDep ROOT @radix-ui/react-slider@1.2.3 OK for: @figma/my-make-file@0.0.1 want: 1.2.3
+357 silly placeDep ROOT @radix-ui/react-slot@1.1.2 OK for: @figma/my-make-file@0.0.1 want: 1.1.2
+358 silly placeDep ROOT @radix-ui/react-switch@1.1.3 OK for: @figma/my-make-file@0.0.1 want: 1.1.3
+359 silly placeDep ROOT @radix-ui/react-tabs@1.1.3 OK for: @figma/my-make-file@0.0.1 want: 1.1.3
+360 silly placeDep ROOT @radix-ui/react-toggle@1.1.2 OK for: @figma/my-make-file@0.0.1 want: 1.1.2
+361 silly placeDep ROOT @radix-ui/react-toggle-group@1.1.2 OK for: @figma/my-make-file@0.0.1 want: 1.1.2
+362 silly placeDep ROOT @radix-ui/react-tooltip@1.1.8 OK for: @figma/my-make-file@0.0.1 want: 1.1.8
+363 silly placeDep ROOT @tailwindcss/vite@4.1.12 OK for: @figma/my-make-file@0.0.1 want: 4.1.12
+364 silly placeDep ROOT vite@6.3.5 OK for: @tailwindcss/vite@4.1.12 want: ^5.2.0 || ^6 || ^7
+365 silly placeDep ROOT @vitejs/plugin-react@4.7.0 OK for: @figma/my-make-file@0.0.1 want: 4.7.0
+366 silly placeDep ROOT class-variance-authority@0.7.1 OK for: @figma/my-make-file@0.0.1 want: 0.7.1
+367 silly placeDep ROOT clsx@2.1.1 OK for: @figma/my-make-file@0.0.1 want: 2.1.1
+368 silly placeDep ROOT cmdk@1.1.1 OK for: @figma/my-make-file@0.0.1 want: 1.1.1
+369 silly placeDep ROOT date-fns@3.6.0 OK for: @figma/my-make-file@0.0.1 want: 3.6.0
+370 silly placeDep ROOT embla-carousel-react@8.6.0 OK for: @figma/my-make-file@0.0.1 want: 8.6.0
+371 silly placeDep ROOT input-otp@1.4.2 OK for: @figma/my-make-file@0.0.1 want: 1.4.2
+372 silly placeDep ROOT lucide-react@0.487.0 OK for: @figma/my-make-file@0.0.1 want: 0.487.0
+373 silly placeDep ROOT motion@12.23.24 OK for: @figma/my-make-file@0.0.1 want: 12.23.24
+374 silly placeDep ROOT next-themes@0.4.6 OK for: @figma/my-make-file@0.0.1 want: 0.4.6
+375 silly placeDep ROOT react-day-picker@8.10.1 OK for: @figma/my-make-file@0.0.1 want: 8.10.1
+376 silly placeDep ROOT react-dnd@16.0.1 OK for: @figma/my-make-file@0.0.1 want: 16.0.1
+377 silly placeDep ROOT react-dnd-html5-backend@16.0.1 OK for: @figma/my-make-file@0.0.1 want: 16.0.1
+378 silly placeDep ROOT react-hook-form@7.55.0 OK for: @figma/my-make-file@0.0.1 want: 7.55.0
+379 silly placeDep ROOT react-popper@2.3.0 OK for: @figma/my-make-file@0.0.1 want: 2.3.0
+380 silly placeDep ROOT react-resizable-panels@2.1.7 OK for: @figma/my-make-file@0.0.1 want: 2.1.7
+381 silly placeDep ROOT react-responsive-masonry@2.7.1 OK for: @figma/my-make-file@0.0.1 want: 2.7.1
+382 silly placeDep ROOT react-slick@0.31.0 OK for: @figma/my-make-file@0.0.1 want: 0.31.0
+383 silly placeDep ROOT recharts@2.15.2 OK for: @figma/my-make-file@0.0.1 want: 2.15.2
+384 silly placeDep ROOT sonner@2.0.3 OK for: @figma/my-make-file@0.0.1 want: 2.0.3
+385 silly placeDep ROOT tailwind-merge@3.2.0 OK for: @figma/my-make-file@0.0.1 want: 3.2.0
+386 silly placeDep ROOT tailwindcss@4.1.12 OK for: @figma/my-make-file@0.0.1 want: 4.1.12
+387 silly placeDep ROOT tw-animate-css@1.3.8 OK for: @figma/my-make-file@0.0.1 want: 1.3.8
+388 silly placeDep ROOT vaul@1.1.2 OK for: @figma/my-make-file@0.0.1 want: 1.1.2
+389 silly fetch manifest @babel/runtime@^7.18.3
+390 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime cache-miss
+391 silly fetch manifest @emotion/babel-plugin@^11.13.5
+392 silly packumentCache full:https://registry.npmjs.org/@emotion%2fbabel-plugin cache-miss
+393 silly fetch manifest @emotion/cache@^11.14.0
+394 silly packumentCache full:https://registry.npmjs.org/@emotion%2fcache cache-miss
+395 silly fetch manifest @emotion/serialize@^1.3.3
+396 silly packumentCache full:https://registry.npmjs.org/@emotion%2fserialize cache-miss
+397 silly fetch manifest @emotion/use-insertion-effect-with-fallbacks@^1.2.0
+398 silly packumentCache full:https://registry.npmjs.org/@emotion%2fuse-insertion-effect-with-fallbacks cache-miss
+399 silly fetch manifest @emotion/utils@^1.4.2
+400 silly packumentCache full:https://registry.npmjs.org/@emotion%2futils cache-miss
+401 silly fetch manifest @emotion/weak-memoize@^0.4.0
+402 silly packumentCache full:https://registry.npmjs.org/@emotion%2fweak-memoize cache-miss
+403 silly fetch manifest hoist-non-react-statics@^3.3.1
+404 silly packumentCache full:https://registry.npmjs.org/hoist-non-react-statics cache-miss
+405 silly fetch manifest loose-envify@^1.1.0
+406 silly packumentCache full:https://registry.npmjs.org/loose-envify cache-miss
+407 http cache https://registry.npmjs.org/@emotion%2fbabel-plugin 3ms (cache hit)
+408 silly packumentCache full:https://registry.npmjs.org/@emotion%2fbabel-plugin set size:83085 disposed:false
+409 silly fetch manifest @babel/runtime@^7.18.3
+410 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime cache-miss
+411 http cache https://registry.npmjs.org/@emotion%2fserialize 4ms (cache hit)
+412 silly packumentCache full:https://registry.npmjs.org/@emotion%2fserialize set size:167908 disposed:false
+413 silly fetch manifest @emotion/is-prop-valid@^1.3.0
+414 silly packumentCache full:https://registry.npmjs.org/@emotion%2fis-prop-valid cache-hit
+415 silly fetch manifest @emotion/use-insertion-effect-with-fallbacks@^1.2.0
+416 silly packumentCache full:https://registry.npmjs.org/@emotion%2fuse-insertion-effect-with-fallbacks cache-miss
+417 http cache https://registry.npmjs.org/@babel%2fruntime 6ms (cache hit)
+418 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime set size:3289397 disposed:false
+419 silly fetch manifest @emotion/utils@^1.4.2
+420 silly packumentCache full:https://registry.npmjs.org/@emotion%2futils cache-miss
+421 http cache https://registry.npmjs.org/@emotion%2fuse-insertion-effect-with-fallbacks 13ms (cache hit)
+422 silly packumentCache full:https://registry.npmjs.org/@emotion%2fuse-insertion-effect-with-fallbacks set size:14021 disposed:false
+423 silly fetch manifest @babel/runtime@^7.28.4
+424 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime cache-miss
+425 http cache https://registry.npmjs.org/hoist-non-react-statics 13ms (cache hit)
+426 silly packumentCache full:https://registry.npmjs.org/hoist-non-react-statics set size:97044 disposed:false
+427 silly fetch manifest clsx@^2.1.1
+428 silly packumentCache full:https://registry.npmjs.org/clsx cache-hit
+429 silly fetch manifest csstype@^3.1.3
+430 silly packumentCache full:https://registry.npmjs.org/csstype cache-miss
+431 http cache https://registry.npmjs.org/loose-envify 14ms (cache hit)
+432 silly packumentCache full:https://registry.npmjs.org/loose-envify set size:12559 disposed:false
+433 silly fetch manifest react-is@^19.2.0
+434 silly packumentCache full:https://registry.npmjs.org/react-is cache-miss
+435 http cache https://registry.npmjs.org/@emotion%2fweak-memoize 14ms (cache hit)
+436 silly packumentCache full:https://registry.npmjs.org/@emotion%2fweak-memoize set size:38359 disposed:false
+437 silly fetch manifest @mui/types@^7.4.8
+438 silly packumentCache full:https://registry.npmjs.org/@mui%2ftypes cache-miss
+439 http cache https://registry.npmjs.org/@emotion%2futils 15ms (cache hit)
+440 silly packumentCache full:https://registry.npmjs.org/@emotion%2futils set size:84286 disposed:false
+441 silly fetch manifest @mui/utils@^7.3.5
+442 silly packumentCache full:https://registry.npmjs.org/@mui%2futils cache-miss
+443 http cache https://registry.npmjs.org/@emotion%2fcache 15ms (cache hit)
+444 silly packumentCache full:https://registry.npmjs.org/@emotion%2fcache set size:203709 disposed:false
+445 silly fetch manifest prop-types@^15.8.1
+446 silly packumentCache full:https://registry.npmjs.org/prop-types cache-miss
+447 http cache https://registry.npmjs.org/@emotion%2futils 5ms (cache hit)
+448 silly packumentCache full:https://registry.npmjs.org/@emotion%2futils set size:84286 disposed:false
+449 silly packumentCache full:https://registry.npmjs.org/@emotion%2futils dispose
+450 silly fetch manifest @mui/system@^7.3.5
+451 silly packumentCache full:https://registry.npmjs.org/@mui%2fsystem cache-miss
+452 http cache https://registry.npmjs.org/@babel%2fruntime 7ms (cache hit)
+453 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime set size:3289397 disposed:false
+454 silly fetch manifest @popperjs/core@^2.11.8
+455 silly packumentCache full:https://registry.npmjs.org/@popperjs%2fcore cache-hit
+456 silly fetch manifest react-transition-group@^4.4.5
+457 silly packumentCache full:https://registry.npmjs.org/react-transition-group cache-miss
+458 http cache https://registry.npmjs.org/@emotion%2fuse-insertion-effect-with-fallbacks 21ms (cache hit)
+459 silly packumentCache full:https://registry.npmjs.org/@emotion%2fuse-insertion-effect-with-fallbacks set size:14021 disposed:false
+460 silly packumentCache full:https://registry.npmjs.org/@emotion%2fuse-insertion-effect-with-fallbacks dispose
+461 silly fetch manifest @mui/core-downloads-tracker@^7.3.5
+462 silly packumentCache full:https://registry.npmjs.org/@mui%2fcore-downloads-tracker cache-miss
+463 http cache https://registry.npmjs.org/@mui%2ftypes 11ms (cache hit)
+464 silly packumentCache full:https://registry.npmjs.org/@mui%2ftypes set size:123701 disposed:false
+465 silly fetch manifest @types/react-transition-group@^4.4.12
+466 silly packumentCache full:https://registry.npmjs.org/@types%2freact-transition-group cache-miss
+467 http cache https://registry.npmjs.org/csstype 13ms (cache hit)
+468 silly packumentCache full:https://registry.npmjs.org/csstype set size:274189 disposed:false
+469 silly fetch manifest scheduler@^0.23.2
+470 silly packumentCache full:https://registry.npmjs.org/scheduler cache-miss
+471 http cache https://registry.npmjs.org/@mui%2futils 15ms (cache hit)
+472 silly packumentCache full:https://registry.npmjs.org/@mui%2futils set size:427004 disposed:false
+473 silly fetch manifest @radix-ui/react-id@1.1.0
+474 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-id cache-miss
+475 http cache https://registry.npmjs.org/react-is 20ms (cache hit)
+476 silly packumentCache full:https://registry.npmjs.org/react-is set size:5178016 disposed:false
+477 silly fetch manifest @radix-ui/primitive@1.1.1
+478 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2fprimitive cache-miss
+479 http cache https://registry.npmjs.org/@babel%2fruntime 40ms (cache hit)
+480 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime set size:3289397 disposed:false
+481 silly fetch manifest @radix-ui/react-context@1.1.1
+482 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-context cache-miss
+483 http cache https://registry.npmjs.org/prop-types 34ms (cache hit)
+484 silly packumentCache full:https://registry.npmjs.org/prop-types set size:76747 disposed:false
+485 silly fetch manifest @radix-ui/react-direction@1.1.0
+486 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-direction cache-miss
+487 http cache https://registry.npmjs.org/react-transition-group 26ms (cache hit)
+488 silly packumentCache full:https://registry.npmjs.org/react-transition-group set size:110654 disposed:false
+489 silly fetch manifest @radix-ui/react-primitive@2.0.2
+490 silly packumentCache full:https://registry.npmjs.org/@radix-ui%2freact-primitive cache-miss
+491 http cache https://registry.npmjs.org/@mui%2fsystem 35ms (cache hit)
+492 verbose cwd /Users/carachen/Documents/cyber ldl
+493 verbose os Darwin 24.6.0
+494 verbose node v24.13.0
+495 verbose npm  v11.6.2
+496 verbose exit 1
+497 verbose code 1
+498 error A complete log of this run can be found in: /Users/carachen/Documents/cyber ldl/.npm-cache/_logs/2026-01-17T13_19_39_521Z-debug-0.log

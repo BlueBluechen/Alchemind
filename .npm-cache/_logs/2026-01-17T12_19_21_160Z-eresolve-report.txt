@@ -1,0 +1,18 @@
+'Log files:
+/Users/carachen/Documents/cyber ldl/.npm-cache/_logs/2026-01-17T12_19_21_160Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: @figma/my-make-file@0.0.1
+Found: vite@undefined
+node_modules/vite
+  dev vite@"6.3.5" from the root project
+
+Could not resolve dependency:
+peer vite@"^5.2.0 || ^6 || ^7" from @tailwindcss/vite@4.1.12
+node_modules/@tailwindcss/vite
+  dev @tailwindcss/vite@"4.1.12" from the root project
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.
